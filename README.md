@@ -114,11 +114,25 @@ Interactive slicers for dynamic filtering:
 
 ## 🌐 Connect With Me
 
-**Khushal Singh Sankhla**
-- GitHub: [khushal280804](https://github.com/khushal280804)
-- LinkedIn: [Khushal Singh Sankhla](https://www.linkedin.com/in/khushal-singh-sankhla/)
-- Email: khushalsinghsankhla203@gmail.com
+<div align="center">
 
+## 👨‍💻 Khushal Singh Sankhla
+
+<p align="center">
+  <a href="https://github.com/khushalsinghsankhla2808">
+    <img src="https://img.shields.io/badge/GitHub-khushalsinghsankhla2808-black?style=for-the-badge&logo=github">
+  </a>
+
+  <a href="https://www.linkedin.com/in/khushal-singh-sankhla/">
+    <img src="https://img.shields.io/badge/LinkedIn-Khushal%20Singh%20Sankhla-blue?style=for-the-badge&logo=linkedin">
+  </a>
+
+  <a href="mailto:khushalsinghsankhla203@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail">
+  </a>
+</p>
+
+</div>
 For queries, feedback, or collaboration, feel free to reach out.
 
 *This dashboard was created for analytical and educational purposes to demonstrate ecommerce sales performance insights using Power BI.*
